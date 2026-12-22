@@ -1,398 +1,51 @@
 <!DOCTYPE html>
 <!-- Designed by Stephan Stan-->
+<!-- To add, change or remove a link, edit links.js. -->
 <html lang="en">
 <head>
     <title>Stephan Stan's Web Services</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link href="vendor/bootstrap-5.3.9/bootstrap.min.css" rel="stylesheet">
-    <script src="vendor/bootstrap-5.3.9/bootstrap.bundle.min.js"></script>
-    <style type="text/css">
-        .col-sm-3 {
-        }
-        /* Bootstrap 5 underlines links; keep them plain as before */
-        a {
-             text-decoration: none;
-        }
-        img {
-             border-radius: 15%;
-             display: inline-block; /* keep the 140x40 box when a logo fails to load */
-        }
-
-  .dropbtn {
-  background-color: black;
-  color: white;
-  padding: 16px;
-  font-size: 16px;
-  border: none;
-}
-
-.dropup {
-  position: relative;
-  display: inline-block;
-}
-
-.dropup-content {
-  display: none;
-  position: absolute;
-  background-color: #f1f1f1;
-  min-width: 160px;
-  bottom: 50px;
-  z-index: 1;
-}
-
-.dropup-content a {
-  color: black;
-  padding: 12px 16px;
-  text-decoration: none;
-  display: block;
-}
-
-.dropup-content a:hover {background-color: #ccc}
-
-.dropup:hover .dropup-content {
-  display: block;
-}
-
-.dropup:hover .dropbtn {
-  background-color: #2980B9;
-}
-
-</style>
-
+    <link href="start-page.css" rel="stylesheet">
 </head>
+<body>
 
-<script>
-    function includeHTML() {
-        var z, i, elmnt, file, xhttp;
-        /*loop through a collection of all HTML elements:*/
-        z = document.getElementsByTagName("*");
-        for (i = 0; i < z.length; i++) {
-            elmnt = z[i];
-            /*search for elements with a certain atrribute:*/
-            file = elmnt.getAttribute("w3-include-html");
-            if (file) {
-                /*make an HTTP request using the attribute value as the file name:*/
-                xhttp = new XMLHttpRequest();
-                xhttp.onreadystatechange = function() {
-                    if (this.readyState == 4) {
-                        if (this.status == 200) {elmnt.innerHTML = this.responseText;}
-                        if (this.status == 404) {elmnt.innerHTML = "Page not found.";}
-                        /*remove the attribute, and call this function once more:*/
-                        elmnt.removeAttribute("w3-include-html");
-                        includeHTML();
-                    }
-                }
-                xhttp.open("GET", file, true);
-                xhttp.send();
-                /*exit the function:*/
-                return;
-            }
-        }
-    };
-</script>
-
-<body style="background-image:url(images/background.jpg)" >
-
-<nav class="navbar navbar-expand-md navbar-dark bg-dark fixed-top">
+<nav class="navbar navbar-expand-xl navbar-dark bg-dark fixed-top">
     <div class="container-fluid">
-    <a class="navbar-brand" href="#">Web Services</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-    </button>
-
-    <div class="collapse navbar-collapse" id="navbarsExampleDefault">
-        <ul class="navbar-nav me-auto">
-            <li class="nav-item">
-                <a class="nav-link active" href="http://www3.telus.net/stephanstan">Home <span class="visually-hidden">(current)</span></a>
-            </li>
-            <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="https://example.com" id="dropdown01" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Financial</a>
-                <div class="dropdown-menu" aria-labelledby="dropdown01">
-                    <a class="dropdown-item" href="https://www.cibconline.cibc.com">CIBC</a>
-                    <a class="dropdown-item" href="https://www.tangerine.ca/en/index.html">Tangerine</a>
-                     <a class="dropdown-item" href="https://www.rbcbank.com/">RBC Cross Border</a>
-                    <a class="dropdown-item" href="https://www.paypal.com/">PayPal</a>
-                    <a class="dropdown-item" href="https://www.canada.ca/en/revenue-agency.html">Canada Revenue Agency</a>
-                    <a class="dropdown-item" href="https://bitbuy.ca/en/sign-in/">bitbuy.ca</a>
-                </div>
-            </li>
-
-            <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="https://example.com" id="dropdown02" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Utilities</a>
-                <div class="dropdown-menu" aria-labelledby="dropdown01">
-                    <a class="dropdown-item" href="https://www.enmax.com">Enmax</a>
-                    <a class="dropdown-item" href="https://outages.enmax.com/portal/#">Enmax Power Outage information</a>
-                    <a class="dropdown-item" href="https://cityonline.calgary.ca">Calgary online</a>
-                </div>
-            </li>
-
-            <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="https://example.com" id="dropdown03" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Investing</a>
-                <div class="dropdown-menu" aria-labelledby="dropdown01">
-                    <a class="dropdown-item" href="https://webbroker.td.com">TD Waterhouse</a>
-                    <a class="dropdown-item" href="https://www.rbcdirectinvesting.com">RBC Direct Investing</a>
-                    <a class="dropdown-item" href="https://us.etrade.com/etx/pxy/login">E*Trade MS</a>
-                    <a class="dropdown-item" href="https://ca.finance.yahoo.com/portfolio/pf_10/view/v3">Yahoo Finance</a>
-                    <a class="dropdown-item" href="https://www.suncor.com">Suncor</a>
-                    <a class="dropdown-item" href="https://login.wealth.morganstanley.ca/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3Dwebaccess_spa%26redirect_uri%3Dhttps%253A%252F%252Fwealth.morganstanley.ca%252Fredirect%26response_type%3Dcode%26scope%3Dopenid%2520profile%2520BrokerEngineApi%2520InvestmentAnalyticsApi%2520DocumentManagementSystemApi%2520identity_admin_api%2520offline_access%2520clientInfo%2520roles%2520email%2520AlertEngineApi%26state%3D69fef6ae2e754617821e6cd91a9712ea%26code_challenge%3D8cc2NGSqVsZXZjsfY0oRmFDejdUcx4mDv4S3w7TagzY%26code_challenge_method%3DS256%26response_mode%3Dquery">Morgan Stanley Wealth Management Canada</a>
-                    <a class="dropdown-item" href="https://www.bnn.ca/">BNN</a>
-                    <a class="dropdown-item" href="https://www.canadianinsider.com/">Canadian Insider</a>
-                </div>
-            </li>
-
-            <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="https://example.com" id="dropdown04" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Email</a>
-                <div class="dropdown-menu" aria-labelledby="dropdown01">
-                    <a class="dropdown-item" href="https://mail.google.com">Gmail</a>
-                    <a class="dropdown-item" href="https://mail.google.com/a/telus.net">Telus Webmail</a>
-                    <a class="dropdown-item" href="https://www.msn.com/en-ca">Microsoft Outlook / OneDrive</a>
-                    <a class="dropdown-item" href="https://internetfax.telus.com">Telus Fax</a>
-                    <a class="dropdown-item" href="https://account.windowsazure.com/Subscriptions">Microsoft Azure Subscriptions</a>
-                </div>
-            </li>
-
-            <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="https://example.com" id="dropdown05" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Retail</a>
-                <div class="dropdown-menu" aria-labelledby="dropdown01">
-                    <a class="dropdown-item" href="https://www.ebay.ca/">Ebay</a>
-                    <a class="dropdown-item" href="https://www.amazon.ca">Amazon.ca</a>
-                    <a class="dropdown-item" href="https://www.walmart.ca/en">Walmart</a>
-                    <a class="dropdown-item" href="https://www.bestbuy.ca/">Best Buy</a>
-                    <a class="dropdown-item" href="https://rbclife.com/~1001/en-ca/home.aspx">RBC Life - Diosin 2</a>
-                    <a class="dropdown-item" href="https://www.memoryexpress.com">Memory Express</a>
-                    <a class="dropdown-item" href="https://www.pinkbike.com/buysell/list/?lat=51.0377&lng=-114.0302&distance=74&category=2&framesize=16,19,24,25,26,28,29&wheelsize=11,10">Pink Bike</a>
-                    <a class="dropdown-item" href="https://ferniebrewing.com/our-beers/seasonal/">Fernie Brewing</a>
-                    <a class="dropdown-item" href="https://www.absak.com">ABS Alaskan</a>
-                    <a class="dropdown-item" href="https://www.garmin.com">Garmin</a>
-                    <a class="dropdown-item" href="https://www.vitamix.com/ca/en_us/">Vitamix</a>
-                    <a class="dropdown-item" href="https://www.starbucks.ca/account/signin">Starbuck Coffee</a>
-                    <a class="dropdown-item" href="https://landish.ca/account/login">Landish Marine Collagen</a>
-                </div>
-            </li>
-
-            <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="https://example.com" id="dropdown06" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Work</a>
-                <div class="dropdown-menu" aria-labelledby="dropdown01">
-                    <a class="dropdown-item" href="https://www.sunlife.ca/en/">Sun Life remitance Morgan Stanley 2021</a>
-                    <a class="dropdown-item" href="https://tier2.mydesk.morganstanley.com/vpn/mydesk.html#/login">Morgan Stanley Citrix</a>
-                    <a class="dropdown-item" href="https://shareworks.solium.com/">Shareworks login</a>
-                    <a class="dropdown-item" href="https://www.owasp.org">OWASP - Open Web Application Security Project</a>
-                    <a class="dropdown-item" href="https://confluence.solium.com/spaces/viewspace.action?key=~stephan.stan">Confluence @Shareworks - works via VPN</a>
-                    <a class="dropdown-item" href="https://desktop.pingone.com/solium/">Shareworks Ping</a>
-                    <a class="dropdown-item" href="https://outlook.office.com/">Shareworks Outlook</a>
-                    <a class="dropdown-item" href="https://teams.microsoft.com/">Shareworks Teams</a>
-                    <a class="dropdown-item" href="https://www.shareworks.com">Shareworks main</a>
-                    <a class="dropdown-item" href="https://www.manulife.ca/personal/group-plans.html">Manulife RRSP</a>
-                    <a class="dropdown-item" href="https://mydesk.morganstanley.com">Morgan Stanley Desktop</a>
-                    <a class="dropdown-item" href="https://tedogrady.blogspot.com">Ted O'Grady Blog</a>
-                </div>
-            </li>
-
-            <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="https://example.com" id="dropdown07" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Services</a>
-                <div class="dropdown-menu" aria-labelledby="dropdown01">
-                    <a class="dropdown-item" href="https://myinsurance.td.com/">TD Home & Auto</a>
-                    <a class="dropdown-item" href="https://turbotax.intuit.ca">Intuit TurboTax</a>
-                    <a class="dropdown-item" href="https://ring.com">Ring</a>
-                    <a class="dropdown-item" href="https://us.norton.com/">Norton</a>
-                    <a class="dropdown-item" href="https://www.siriusxm.com/">SiriusXM Subscription</a>
-                    <a class="dropdown-item" href="https://corehealthcentre.janeapp.com/login"> Core Chiro</a>
-                    <a class="dropdown-item" href="https://calgarylibrary.ca/my-account/">Calgary Public Library</a>
-                    <a class="dropdown-item" href="https://www.macleodtrailtoyota.ca/service/overview">Macleod Trail Toyota Service</a>
-                    <a class="dropdown-item" href="https://www.macleodtrailtoyota.ca/service/book-service">Macleod Trail Toyota - Book Service</a>
-                    <a class="dropdown-item" href="https://account.alberta.ca">MyAlberta Digital ID</a>
-                    <a class="dropdown-item" href="https://j100.gov.bc.ca/pub/ras/signin.aspx">BC Fishing License</a>     
-                    <a class="dropdown-item" href="https://www.mycalgarycoop.com/">Calgary Co-op</a>     
-                    <a class="dropdown-item" href="http://www.justcloud.com">Just Cloud</a>
-                    <a class="dropdown-item" href="http://KodokanYYC.zenplanner.com">KodokanYYC BJJ</a>
-                    <a class="dropdown-item" href="https://triangle.canadiantire.ca/en/registration.html#create">Canadian Tire Triangle Rewards</a>
-                    <a class="dropdown-item" href="https://support.lexmark.com/index?segment=SUPPORT&userlocale=EN_CA&locale=en&productCode=LEXMARK_MC3224&page=product&frompage=null#1">Lexmark Printer Support</a>
-                    
-                </div>
-            </li>
-
-            <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="https://example.com" id="dropdown08" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Weather</a>
-                <div class="dropdown-menu" aria-labelledby="dropdown01">
-                    <a class="dropdown-item" href="https://weatheryyc.com">Weatheryyc</a>
-                    <a class="dropdown-item" href="https://511.alberta.ca/">Alberta 511 - Road Reports</a>
-                    <a class="dropdown-item" href="https://www.calgary.ca/Transportation/Roads/Pages/Traffic/Advisories-closures-and-detours/Calgary-Traffic-Cameras.aspx">Calgary Traffic Cameras</a>
-                    <a class="dropdown-item" href="https://weather.gc.ca/en/location/index.html?coords=51.295,-116.964">Weather Office</a>
-                    <a class="dropdown-item" href="https://cloudatlas.wmo.int/en/cloud-identification-guide.html">Cloud Atlas</a>
-                    <a class="dropdown-item" href="https://weather.org">Weather Org</a>
-                    <a class="dropdown-item" href="https://www.spaceweatherlive.com/">Speace Weather Live</a>
-                    <a class="dropdown-item" href="https://sharaku.eorc.jaxa.jp/GSMaP/index.htm">EORC</a>
-                </div>
-            </li>
-
-            <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="https://example.com" id="dropdown09" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Space</a>
-                <div class="dropdown-menu" aria-labelledby="dropdown01">
-                    <a class="dropdown-item" href="https://www.spacex.com">SpaceX</a>
-                    <a class="dropdown-item" href="https://www.esa.int/ESA">European Space Agency</a>
-                    <a class="dropdown-item" href="https://www.blueorigin.com">Blue Origin</a>
-                    <a class="dropdown-item" href="https://spaceflightnow.com/">Space Flight Now</a>
-                </div>
-            </li>
-
-            <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="https://example.com" id="dropdown10" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Software Dev</a>
-                <div class="dropdown-menu" aria-labelledby="dropdown01">
-                    <a class="dropdown-item" href="https://github.com">Git Hub</a>
-                    <a class="dropdown-item" href="https://sites.google.com">Google Sites</a>
-                    <a class="dropdown-item" href="https://gradle.org/releases">Gradle download</a>
-                    <a class="dropdown-item" href="https://gebish.org/">Geb Browser Automation</a>
-                    <a class="dropdown-item" href="https://neo4j.com">Neo4j Graph Platform</a>
-                    <a class="dropdown-item" href="https://spring.io/">Spring Boot</a>
-                    <a class="dropdown-item" href="https://jenkins.io/">Jenkins CI</a>
-                    <a class="dropdown-item" href="https://getbootstrap.com/">Get Bootstrap</a>
-                    <a class="dropdown-item" href="https://www.docker.com/">Docker</a>
-                    <a class="dropdown-item" href="https://groups.google.com/forum/#!forum/ptgram24">Google forum</a>
-                    <a class="dropdown-item" href="https://www.tensorflow.org">Tensorflow AI</a>
-                    <a class="dropdown-item" href="https://dialogflow.com/">Google Chatbot - Dialogflow</a>
-                    <a class="dropdown-item" href="https://www.udemy.com/">Udemy online learning</a>
-                    <a class="dropdown-item" href="https://www.pluralsight.com/learn">Pluralsight Learning</a>
-                    <a class="dropdown-item" href="https://codepen.io/login">CodePen login</a>
-                    <a class="dropdown-item" href="https://bitly.com/a/sign_in">bitly - url shortening</a>
-                    <a class="dropdown-item" href="https://jsbin.com/">jsbin.com - javascript experimenting</a>
-                    <a class="dropdown-item" href="https://claude.ai/login">Claude AI</a>
-                </div>
-            </li>
-
-            <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="https://example.com" id="dropdown11" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">OMG</a>
-                <div class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdown01">
-                    <a class="dropdown-item" href="https://projecteuler.net/about">Project Euler</a>
-                    <a class="dropdown-item" href="https://jenkins.io/">Jenkins</a>
-                    <a class="dropdown-item" href="https://chocolatealchemy.com/">chocolate alchemy</a>
-                    <a class="dropdown-item" href="https://github.com/stephanstan/stephanstan.github.io/issues">stephanstan.github.io issues</a>
-                    <a class="dropdown-item" href="https://boinc.netsoft-online.com/e107_plugins/boinc/get_user.php?cpid=d279ce6400799fb68c122a65b3a67ae0">BOINC Stats - Stephan</a>
-                    <a class="dropdown-item" href="https://www.castanet.net/">Castanet Okanagan news</a>
-                    <a class="dropdown-item" href="https://www.cbc.ca/listen/live-radio/1-5-calgary-eyeopener">CBC Calgary Eyeopener</a>
-                    <a class="dropdown-item" href="https://curiouskoiproofreading.ca/blog">curiouskoiproofreading.ca</a>
-                    <a class="dropdown-item" href="https://www.google.com/maps/d/">Google Custom Maps import lat long</a>
-                    <a class="dropdown-item" href="https://chat.openai.com/">OpenAI - ChatGPT /</a>
-                    <a class="dropdown-item" href=" https://www.youtube.com/watch?v=5x3Hy7zie94">Lightroom Classic workflow CCF</a>
-                 </div>
-            </li>
-
-           <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="https://example.com" id="dropdow11" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Real Estate</a>
-                <div class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdown01">
-                    <a class="dropdown-item" href="https://www.alberta.ca/residential-tenancy-dispute-resolution-service">Residential Tenancy Dispute Resolution Service</a>
-                    <a class="dropdown-item" href="https://comfree.com">Commission Free transactions</a>
-                    <a class="dropdown-item" href="https://www.realtor.ca/">MLS Listings</a>
-                    <a class="dropdown-item" href="https://assessmentsearch.calgary.ca/externallogin.aspx">City of Calgary Property Tax Assessment</a>
-                    <a class="dropdown-item" href="https://matrix.pillarnine.com/Matrix/Public/Portal.aspx?ID=0-649226145-10">Suited House Portal</a>
-                    <a class="dropdown-item" href="https://www.rentfaster.ca/?utm_source=gmb-calgary-website-home">Rent Faster</a> 
-                    <a class="dropdown-item" href="https://mycalgary.com/crime-statistics/highland-park-crime-activity-update/">Highland Park Statistics </a>
-                </div>
-            </li>
-        </ul>
+        <a class="navbar-brand" href="#">Web Services</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-bar" aria-controls="menu-bar" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu-bar">
+            <ul class="navbar-nav me-auto" id="top-menus"></ul>
+        </div>
     </div>
-</div>
 </nav>
 
-<br>
-<br>
-<br>
+<div class="alert alert-warning m-3" id="problem" hidden>
+    The links can't be shown because links.js has a typing mistake, such as a missing quote or comma. Undo the last change to that file to bring them back.
+</div>
+<noscript><div class="alert alert-warning m-3">This page needs JavaScript to show its links.</div></noscript>
 
-<div w3-include-html="html/logo_links.html"></div>
-<script>
-    includeHTML();
-</script>
+<div class="search">
+    <input class="form-control" type="search" id="search" placeholder="Search all links" aria-label="Search all links" autocomplete="off">
+</div>
+<div class="results list-group" id="results" aria-live="polite" hidden></div>
+
+<div id="page">
+    <div class="logos" id="logos"></div>
+
+    <div class="text-center">
+        <p>Created May 4, 2002<br>
+        Last Updated March 10, 2019</p>
+    </div>
+
+    <div id="bottom-menus"></div>
 </div>
 
-<div class="dropup">
-  <button class="dropbtn">IT Recruiting</button>
-  <div class="dropup-content">
-     <a class="dropdown-item" href="https://www.procom.ca/app/jobs#">Procom recruiting</a>
-     <a class="dropdown-item" href="https://www.sisystems.com">SI Systems Consulting</a>
-     <a class="dropdown-item" href="http://www.ngx.com">NGX TSX </a>
-  </div> 
-</div>
-    
-<div class="dropup">
-  <button class="dropbtn">Music</button>
-  <div class="dropup-content">
-     <a class="dropdown-item" href="https://www.halleonard.com/mylibrary/">Hal Leonard Music</a>
-     <a class="dropdown-item" href="https://banjobenclark.com/">Banjo Ben Clark - Mandolin</a>
-     <a class="dropdown-item" href="https://musikverket.se/musikochteaterbiblioteket/ladda-ner-noter/boijes-samling/?lang=en">Boijes Collection - Classical Guitar</a>
-     <a class="dropdown-item" href="https://www.stringsbymail.com/">Guitar Strings by Mail</a>
-     <a class="dropdown-item" href="https://www.letourneauguitars.com/">Letourneau Guitars</a>
-     <a class="dropdown-item" href="https://www.morrishguitars.com/for-sale.html">Morrish Guitars</a>  
-    <a class="dropdown-item" href="https://courses.jazzduets.com/">Jazz Duets Thesaurus of Triad Pairs</a>
-    <a class="dropdown-item" href="https://www.learnjazzstandards.com/">Learn Jazz Standards</a>
-      <a class="dropdown-item" href="https://improviseforreal.com">Improvise for Real</a>
-  </div>
-</div>
-
-<div class="dropup">
-  <button class="dropbtn">Hunting</button>
-  <div class="dropup-content">
-     <a class="dropdown-item" href="https://aheia.com/products/1911-online-hunter-education-certification-manual">Alberta Hunter Education</a>
-  </div>
-</div>
-    
-<div class="dropup">
-  <button class="dropbtn">Kitchen Products</button>
-  <div class="dropup-content">
-     <a class="dropdown-item" href="https://www.zulaykitchen.com/">Zulay Kitchen</a>
-     <a class="dropdown-item" href="https://recipes.anovaculinary.com">Anova Culinary Sous Vide</a>
-  </div>
-</div>
-    
-<div class="dropup">
-  <button class="dropbtn">Food</button>
-  <div class="dropup-content">
-     <a class="dropdown-item" href="https://simplesimonpies.com">Simon Pies</a>
-     <a class="dropdown-item" href="https://www.saveonfoods.com/?_ga=2.118350798.634654723.1565933428-308542385.1565933426">Save On Foods</a>
-  </div>
-    </div>
-    
-    <div class="dropup">
-  <button class="dropbtn">HTML Reference</button>
-  <div class="dropup-content"
-     <a class="dropdown-item" href="https://bitly.com/a/sign_in">Bitly.com forwarding</a>
-     <a class="dropdown-item" href="https://validator.w3.org">W3 HTML Validator</a>
-  </div>
-    </div>
-
-<div class="dropup">
-  <button class="dropbtn">Video Streaming</button>
-  <div class="dropup-content">
-     <a class="dropdown-item" href="https://www.paramountplus.com/ca/signin/">Paramount Plus</a>
-     <a class="dropdown-item" href="https://www.netflix.com/ca/login">Netflix</a>
-  </div>
-    </div>
-
-<div class="dropup">
-  <button class="dropbtn">Sailing</button>
-  <div class="dropup-content">
-     <a class="dropdown-item" href="http://www.laser.org">Laser Org</a>
-     <a class="dropdown-item" href="http://www.laserforum.org">Laser Forum</a>
-     <a class="dropdown-item" href="http://www.sailing.ca/home.asp">Sailing.ca</a>
-     <a class="dropdown-item" href="https://game.finckh.net/indexe.htm">Sailing Rules</a>
-     <a class="dropdown-item" href="https://calgaryyachtclub.wildapricot.org/">Calgary Yacht Club</a>
-     <a class="dropdown-item" href="https://www.albertasailing.com">Alberta Sailing</a>
-     <a class="dropdown-item" href="https://www.thecampfirecollective.com/boatsmart/canadian-boating-license/">Boatsmart boating license</a>
-  </div>
-    </div>
-
-<div class="dropup">
-  <button class="dropbtn">Woodworking</button>
-  <div class="dropup-content">
-     <a class="dropdown-item" href="https://www.rockler.com/">Rockler drawer slides</a>
-  </div>
-    </div>
-
-
-<div class="dropup">
-  <button class="dropbtn">TaeKwondo</button>
-  <div class="dropup-content">
-     <a class="dropdown-item" href="https://courses.kineto-flex.com/">kineto-flex</a>
-  </div>
-    </div>
+<script src="vendor/bootstrap-5.3.9/bootstrap.bundle.min.js"></script>
+<script src="links.js"></script>
+<script src="start-page.js"></script>
 </body>
 </html>
