@@ -112,6 +112,7 @@ const LINKS = {
       { name: "Gradle download", url: "https://gradle.org/releases" },
       { name: "Geb Browser Automation", url: "https://gebish.org/" },
       { name: "Neo4j Graph Platform", url: "https://neo4j.com" },
+      { name: "Neo4j - aura db", url: "https://neo4j.com/product/auradb/" },
       { name: "Spring Boot", url: "https://spring.io/" },
       { name: "Jenkins CI", url: "https://jenkins.io/" },
       { name: "Get Bootstrap", url: "https://getbootstrap.com/" },
