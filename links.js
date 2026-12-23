@@ -51,7 +51,6 @@ const LINKS = {
       { name: "Amazon.ca", url: "https://www.amazon.ca" },
       { name: "Walmart", url: "https://www.walmart.ca/en" },
       { name: "Best Buy", url: "https://www.bestbuy.ca/" },
-      { name: "RBC Life - Diosin 2", url: "https://rbclife.com/~1001/en-ca/home.aspx" },
       { name: "Memory Express", url: "https://www.memoryexpress.com" },
       { name: "Pink Bike", url: "https://www.pinkbike.com/buysell/list/?lat=51.0377&lng=-114.0302&distance=74&category=2&framesize=16,19,24,25,26,28,29&wheelsize=11,10" },
       { name: "Fernie Brewing", url: "https://ferniebrewing.com/our-beers/seasonal/" },
@@ -88,8 +87,6 @@ const LINKS = {
       { name: "MyAlberta Digital ID", url: "https://account.alberta.ca" },
       { name: "BC Fishing License", url: "https://j100.gov.bc.ca/pub/ras/signin.aspx" },
       { name: "Calgary Co-op", url: "https://www.mycalgarycoop.com/" },
-      { name: "Just Cloud", url: "http://www.justcloud.com" },
-      { name: "KodokanYYC BJJ", url: "http://KodokanYYC.zenplanner.com" },
       { name: "Canadian Tire Triangle Rewards", url: "https://triangle.canadiantire.ca/en/registration.html#create" },
       { name: "Lexmark Printer Support", url: "https://support.lexmark.com/index?segment=SUPPORT&userlocale=EN_CA&locale=en&productCode=LEXMARK_MC3224&page=product&frompage=null#1" },
     ] },
@@ -134,7 +131,6 @@ const LINKS = {
       { name: "Jenkins", url: "https://jenkins.io/" },
       { name: "chocolate alchemy", url: "https://chocolatealchemy.com/" },
       { name: "stephanstan.github.io issues", url: "https://github.com/stephanstan/stephanstan.github.io/issues" },
-      { name: "BOINC Stats - Stephan", url: "https://boinc.netsoft-online.com/e107_plugins/boinc/get_user.php?cpid=d279ce6400799fb68c122a65b3a67ae0" },
       { name: "Castanet Okanagan news", url: "https://www.castanet.net/" },
       { name: "CBC Calgary Eyeopener", url: "https://www.cbc.ca/listen/live-radio/1-5-calgary-eyeopener" },
       { name: "curiouskoiproofreading.ca", url: "https://curiouskoiproofreading.ca/blog" },
@@ -155,7 +151,6 @@ const LINKS = {
 
   // The logo grid, left to right and top to bottom, eight to a row on a wide screen.
   logos: [
-    { name: "Kibon Poomse", url: "http://stephanstan.googlepages.com/taekwondolinks", logo: "images/logos/poomse.jpg" },
     { name: "Facebook", url: "https://www.facebook.com", logo: "images/logos/facebook.jpg" },
     { name: "Hunting Alberta", url: "https://www.albertarelm.com/", logo: "images/logos/alberta-hunting.png" },
     { name: "Crowfoot Family Practice", url: "https://www.cvfp.com", logo: "images/logos/crowfoot-family.jpg" },
@@ -211,7 +206,6 @@ const LINKS = {
     { name: "Wikipedia", url: "https://en.wikipedia.org/wiki/Main_Page", logo: "images/logos/wikipedia.jpg" },
     { name: "Bow Man", url: "https://www.addictinggames.com/shooting-games/bowman2.jsp" },
     { name: "Reuters News", url: "https://www.reuters.com", logo: "images/logos/reuters-news.png" },
-    { name: "Royal Body Care", url: "https://hwhmarketplace.com", logo: "images/logos/royal-body-care.png" },
     { name: "Telus", url: "https://www.telus.com/en/", logo: "images/logos/telus.svg" },
     { name: "iphone", url: "https://www.apple.com/iphone", logo: "images/logos/i-phone.png" },
     { name: "draw_io", url: "https://www.draw.io/", logo: "images/logos/drawio.jpg" },
@@ -249,7 +243,6 @@ const LINKS = {
     { name: "FML", url: "https://www.fmylife.com/tops", logo: "images/logos/fml.png" },
     { name: "WhereIsRoadster", url: "https://www.whereisroadster.com/", logo: "images/logos/where-roadster.png" },
     { name: "Perplexity ai", url: "https://www.perplexity.ai", logo: "images/logos/perplexity.svg" },
-    { name: "Pocket", url: "https://app.getpocket.com/", logo: "images/logos/pocket.jpg" },
     { name: "Libre Cad", url: "https://librecad.org/", logo: "images/logos/libre-cad.png" },
   ],
 
@@ -258,7 +251,6 @@ const LINKS = {
     { menu: "IT Recruiting", links: [
       { name: "Procom recruiting", url: "https://www.procom.ca/app/jobs#" },
       { name: "SI Systems Consulting", url: "https://www.sisystems.com" },
-      { name: "NGX TSX", url: "http://www.ngx.com" },
     ] },
     { menu: "Music", links: [
       { name: "Hal Leonard Music", url: "https://www.halleonard.com/mylibrary/" },
@@ -291,7 +283,6 @@ const LINKS = {
       { name: "Netflix", url: "https://www.netflix.com/ca/login" },
     ] },
     { menu: "Sailing", links: [
-      { name: "Laser Org", url: "http://www.laser.org" },
       { name: "Laser Forum", url: "http://www.laserforum.org" },
       { name: "Sailing.ca", url: "http://www.sailing.ca/home.asp" },
       { name: "Sailing Rules", url: "https://game.finckh.net/indexe.htm" },
