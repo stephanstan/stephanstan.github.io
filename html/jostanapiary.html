@@ -1,40 +1,42 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+<head>
+    <title>J.O. Stan Apiary Map</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="../vendor/leaflet-1.9.4/leaflet.css" rel="stylesheet">
+</head>
 <body>
 
-<h1>J.O. Stan Apiary Google Map v4</h1>
+<h1>J.O. Stan Apiary Map</h1>
 
-<div id="googleMap" style="width:100%;height:500px;"></div>
+<div id="map" style="width:100%;height:500px;"></div>
+<noscript>This page needs JavaScript to show the map.</noscript>
 
-
+<script src="../vendor/leaflet-1.9.4/leaflet.js"></script>
 <script>
-function myMap() {
-var myCentre = new google.maps.LatLng(50.322612, -119.242497);  
-var mapProp= {
-  center:myCentre,
-  zoom:15,
-};
-var marker = new google.maps.Marker({
-  position: myCentre,
-  animation:google.maps.Animation.DROP,
-  title:"Treasure here!"});
+const apiary = [50.322612, -119.242497];
 
-  var fiveKmCircle = new google.maps.Circle({
-  center:myCentre,
-  radius:1000,
-  strokeColor:"#0000FF",
-  strokeOpacity:0.8,
-  strokeWeight:2,
-  fillColor:"#0000FF",
-  fillOpacity:0.05
-});
-var map = new google.maps.Map(document.getElementById("googleMap"),mapProp);
-marker.setMap(map);
-fiveKmCircle.setMap(map);
-}
+const map = L.map("map").setView(apiary, 15);
+
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  maxZoom: 19,
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+}).addTo(map);
+
+L.marker(apiary, { title: "Treasure here!", alt: "J.O. Stan Apiary" }).addTo(map);
+
+// 1 km around the apiary. Not clickable, so the map can still be dragged through it.
+L.circle(apiary, {
+  radius: 1000,
+  color: "#0000FF",
+  opacity: 0.8,
+  weight: 2,
+  fillColor: "#0000FF",
+  fillOpacity: 0.05,
+  interactive: false
+}).addTo(map);
 </script>
-
-<script src="https://maps.googleapis.com/maps/api/js?key=NEW_KEY&callback=myMap"></script>
 
 </body>
 </html>
