@@ -62,9 +62,6 @@ const LINKS = {
     { menu: "Work", links: [
       { name: "Sun Life remittance Morgan Stanley 2021", url: "https://www.sunlife.ca/en/" },
       { name: "OWASP - Open Web Application Security Project", url: "https://www.owasp.org" },
-      { name: "Shareworks Outlook", url: "https://outlook.office.com/" },
-      { name: "Shareworks Teams", url: "https://teams.microsoft.com/" },
-      { name: "Shareworks main", url: "https://www.shareworks.com" },
       { name: "Manulife RRSP", url: "https://www.manulife.ca/personal/group-plans.html" },
       { name: "Ted O'Grady Blog", url: "https://tedogrady.blogspot.com" },
     ] },
