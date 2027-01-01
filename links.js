@@ -34,7 +34,7 @@ const LINKS = {
       { name: "E*Trade MS", url: "https://us.etrade.com/etx/pxy/login" },
       { name: "Yahoo Finance", url: "https://ca.finance.yahoo.com/portfolio/pf_10/view/v3" },
       { name: "Suncor", url: "https://www.suncor.com" },
-      { name: "Morgan Stanley Wealth Management Canada", url: "https://login.wealth.morganstanley.ca/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3Dwebaccess_spa%26redirect_uri%3Dhttps%253A%252F%252Fwealth.morganstanley.ca%252Fredirect%26response_type%3Dcode%26scope%3Dopenid%2520profile%2520BrokerEngineApi%2520InvestmentAnalyticsApi%2520DocumentManagementSystemApi%2520identity_admin_api%2520offline_access%2520clientInfo%2520roles%2520email%2520AlertEngineApi%26state%3D69fef6ae2e754617821e6cd91a9712ea%26code_challenge%3D8cc2NGSqVsZXZjsfY0oRmFDejdUcx4mDv4S3w7TagzY%26code_challenge_method%3DS256%26response_mode%3Dquery" },
+      { name: "Morgan Stanley Wealth Management Canada", url: "https://wealth.morganstanley.ca/" },
       { name: "BNN", url: "https://www.bnn.ca/" },
       { name: "Canadian Insider", url: "https://www.canadianinsider.com/" },
     ] },
