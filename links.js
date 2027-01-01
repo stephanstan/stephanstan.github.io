@@ -238,7 +238,7 @@ const LINKS = {
     { name: "Flipboard", url: "https://flipboard.com/", logo: "images/logos/flipboard.svg" },
     { name: "graphAware", url: "https://graphaware.com/", logo: "images/logos/graph-aware.png" },
     { name: "Hockey Writers", url: "https://thehockeywriters.com/", logo: "images/logos/hockey-writers.svg" },
-    { name: "Save On Foods", url: "https://www.saveonfoods.com/sm/planning/rsid/6604/circular/", logo: "https://www.saveonfoods.com/img/sof_primary.png" },
+    { name: "Save On Foods", url: "https://www.saveonfoods.com/sm/planning/rsid/6604/circular/", logo: "images/logos/save-on-foods.png" },
     { name: "FML", url: "https://www.fmylife.com/tops", logo: "images/logos/fml.png" },
     { name: "WhereIsRoadster", url: "https://www.whereisroadster.com/", logo: "images/logos/where-roadster.png" },
     { name: "Perplexity ai", url: "https://www.perplexity.ai", logo: "images/logos/perplexity.svg" },
