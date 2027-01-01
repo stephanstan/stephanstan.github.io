@@ -61,16 +61,11 @@ const LINKS = {
     ] },
     { menu: "Work", links: [
       { name: "Sun Life remittance Morgan Stanley 2021", url: "https://www.sunlife.ca/en/" },
-      { name: "Morgan Stanley Citrix", url: "https://tier2.mydesk.morganstanley.com/vpn/mydesk.html#/login" },
-      { name: "Shareworks login", url: "https://shareworks.solium.com/" },
       { name: "OWASP - Open Web Application Security Project", url: "https://www.owasp.org" },
-      { name: "Confluence @Shareworks - works via VPN", url: "https://confluence.solium.com/spaces/viewspace.action?key=~stephan.stan" },
-      { name: "Shareworks Ping", url: "https://desktop.pingone.com/solium/" },
       { name: "Shareworks Outlook", url: "https://outlook.office.com/" },
       { name: "Shareworks Teams", url: "https://teams.microsoft.com/" },
       { name: "Shareworks main", url: "https://www.shareworks.com" },
       { name: "Manulife RRSP", url: "https://www.manulife.ca/personal/group-plans.html" },
-      { name: "Morgan Stanley Desktop", url: "https://mydesk.morganstanley.com" },
       { name: "Ted O'Grady Blog", url: "https://tedogrady.blogspot.com" },
     ] },
     { menu: "Services", links: [
