@@ -158,7 +158,7 @@ const LINKS = {
     { name: "Grails", url: "https://grails.org/download.html", logo: "images/logos/grails.jpg" },
     { name: "Ta da List", url: "https://stephanstan.tadalist.com", logo: "images/logos/tada-list.gif" },
     { name: "Red Arrow Bus", url: "https://www.redarrow.ca", logo: "images/logos/red-arrow.jpg" },
-    { name: "London Drugs", url: "https://www.londondrugs.com/Cultures/en-US/default.htm", logo: "images/logos/london-drugs.jpg" },
+    { name: "London Drugs", url: "https://www.londondrugs.com/", logo: "images/logos/london-drugs.jpg" },
     { name: "Alberta WMU descriptions", url: "http://www.albertaregulations.ca", logo: "images/logos/alberta-wmu.jpg" },
     { name: "North Okanagan", url: "https://www.rdno.ca/", logo: "images/rdno_logo.png" },
     { name: "Canada Post Information", url: "https://www.canadapost.ca/web/en/home.page", logo: "images/logos/canada-post.svg" },
