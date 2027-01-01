@@ -191,7 +191,6 @@ const LINKS = {
     { name: "JPL Solar Systen", url: "https://ssd.jpl.nasa.gov/", logo: "images/logos/jpl-data.png" },
     { name: "CNN News", url: "https://www.cnn.com", logo: "images/logos/cnn.svg" },
     { name: "Azure", url: "https://azure.microsoft.com/en-us/", logo: "images/logos/azure.jpg" },
-    { name: "Amazon RDS", url: "https://aws.amazon.com/rds", logo: "https://www.percona.com/blog/wp-content/uploads/2016/07/Amazon-RDS-and-pt-online-schema-change.png" },
     { name: "Amazon Web Services", url: "https://aws.amazon.com/free", logo: "images/logos/aws.png" },
     { name: "Kijiji Calgary", url: "https://www.kijiji.ca/", logo: "images/logos/kijiji.png" },
     { name: "Ocean Network Canada", url: "https://www.oceannetworks.ca", logo: "images/logos/ocean-network.svg" },
