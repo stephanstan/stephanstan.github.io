@@ -237,7 +237,7 @@ const LINKS = {
     { name: "ESPN", url: "https://www.espn.com/nhl/", logo: "images/logos/espn.jpg" },
     { name: "Flipboard", url: "https://flipboard.com/", logo: "images/logos/flipboard.svg" },
     { name: "graphAware", url: "https://graphaware.com/", logo: "images/logos/graph-aware.png" },
-    { name: "Hockey Writers", url: "https://thehockeywriters.com/", logo: "https://s3951.pcdn.co/wp-content/uploads/2013/10/cropped-THW-Logo-trans_150x150-e1386215010808-2.png" },
+    { name: "Hockey Writers", url: "https://thehockeywriters.com/", logo: "images/logos/hockey-writers.svg" },
     { name: "Save On Foods", url: "https://www.saveonfoods.com/sm/planning/rsid/6604/circular/", logo: "https://www.saveonfoods.com/img/sof_primary.png" },
     { name: "FML", url: "https://www.fmylife.com/tops", logo: "images/logos/fml.png" },
     { name: "WhereIsRoadster", url: "https://www.whereisroadster.com/", logo: "images/logos/where-roadster.png" },
