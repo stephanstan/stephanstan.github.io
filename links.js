@@ -60,7 +60,7 @@ const LINKS = {
       { name: "Landish Marine Collagen", url: "https://landish.ca/account/login" },
     ] },
     { menu: "Work", links: [
-      { name: "Sun Life remitance Morgan Stanley 2021", url: "https://www.sunlife.ca/en/" },
+      { name: "Sun Life remittance Morgan Stanley 2021", url: "https://www.sunlife.ca/en/" },
       { name: "Morgan Stanley Citrix", url: "https://tier2.mydesk.morganstanley.com/vpn/mydesk.html#/login" },
       { name: "Shareworks login", url: "https://shareworks.solium.com/" },
       { name: "OWASP - Open Web Application Security Project", url: "https://www.owasp.org" },
@@ -96,7 +96,7 @@ const LINKS = {
       { name: "Weather Office", url: "https://weather.gc.ca/en/location/index.html?coords=51.295,-116.964" },
       { name: "Cloud Atlas", url: "https://cloudatlas.wmo.int/en/cloud-identification-guide.html" },
       { name: "Weather Org", url: "https://weather.org" },
-      { name: "Speace Weather Live", url: "https://www.spaceweatherlive.com/" },
+      { name: "Space Weather Live", url: "https://www.spaceweatherlive.com/" },
       { name: "EORC", url: "https://sharaku.eorc.jaxa.jp/GSMaP/index.htm" },
     ] },
     { menu: "Space", links: [
@@ -233,7 +233,7 @@ const LINKS = {
     { name: "Twitter", url: "https://twitter.com/login", logo: "images/logos/twitter.jpg" },
     { name: "CKNW", url: "http://www.cknw.com", logo: "images/logos/cknw.png" },
     { name: "spaceFlight", url: "https://spaceflightnow.com/", logo: "images/logos/spaceflight.png" },
-    { name: "spaceFlight", url: "https://www.ranker.com/tags/weird-history-on-instagram", logo: "images/logos/spaceflight-2.jpg" },
+    { name: "Weird History", url: "https://www.ranker.com/tags/weird-history-on-instagram", logo: "images/logos/spaceflight-2.jpg" },
     { name: "ESPN", url: "https://www.espn.com/nhl/", logo: "images/logos/espn.jpg" },
     { name: "Flipboard", url: "https://flipboard.com/", logo: "images/logos/flipboard.svg" },
     { name: "graphAware", url: "https://graphaware.com/", logo: "images/logos/graph-aware.png" },
