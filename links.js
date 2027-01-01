@@ -283,7 +283,7 @@ const LINKS = {
     ] },
     { menu: "Sailing", links: [
       { name: "Laser Forum", url: "http://www.laserforum.org" },
-      { name: "Sailing.ca", url: "http://www.sailing.ca/home.asp" },
+      { name: "Sailing.ca", url: "https://www.sailing.ca/" },
       { name: "Sailing Rules", url: "https://game.finckh.net/indexe.htm" },
       { name: "Calgary Yacht Club", url: "https://calgaryyachtclub.wildapricot.org/" },
       { name: "Alberta Sailing", url: "https://www.albertasailing.com" },
