@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 80" role="img" aria-label="The Hockey Writers">
+  <rect width="280" height="80" fill="#fff"/>
+  <!-- crossed hockey sticks behind the shield -->
+  <g fill="none" stroke="#222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M78 10 22 70H8"/>
+    <path d="M22 10 78 70H92"/>
+  </g>
+  <!-- shield -->
+  <path d="M20 9Q50 1 80 9V38Q80 62 50 75 20 62 20 38Z" fill="#1d3f8f" stroke="#9aa1ab" stroke-width="4"/>
+  <path d="M22 48H78Q73 63 50 73 27 63 22 48Z" fill="#b3202c"/>
+  <path d="M22 22H78M22 48H78" stroke="#fff" stroke-width="3"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="bold">
+    <text x="50" y="43" font-size="21" text-anchor="middle" textLength="48" lengthAdjust="spacingAndGlyphs" fill="#fff">THW</text>
+    <text x="104" y="24" font-size="15" fill="#b3202c" textLength="34">THE</text>
+    <text x="104" y="48" font-size="26" fill="#1d3f8f" textLength="164" lengthAdjust="spacingAndGlyphs">HOCKEY</text>
+    <text x="104" y="71" font-size="26" fill="#1d3f8f" textLength="164" lengthAdjust="spacingAndGlyphs">WRITERS</text>
+  </g>
+</svg>
