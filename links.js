@@ -118,7 +118,6 @@ const LINKS = {
       { name: "Docker", url: "https://www.docker.com/" },
       { name: "Google forum", url: "https://groups.google.com/forum/#!forum/ptgram24" },
       { name: "Tensorflow AI", url: "https://www.tensorflow.org" },
-      { name: "Google Chatbot - Dialogflow", url: "https://dialogflow.com/" },
       { name: "Udemy online learning", url: "https://www.udemy.com/" },
       { name: "Pluralsight Learning", url: "https://www.pluralsight.com/learn" },
       { name: "CodePen login", url: "https://codepen.io/login" },
