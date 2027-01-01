@@ -15,7 +15,6 @@ const LINKS = {
 
   // Menus across the top. An entry with a url and no links is a plain link.
   topMenus: [
-    { menu: "Home", url: "http://www3.telus.net/stephanstan" },
     { menu: "Financial", links: [
       { name: "CIBC", url: "https://www.cibconline.cibc.com" },
       { name: "Tangerine", url: "https://www.tangerine.ca/en/index.html" },
