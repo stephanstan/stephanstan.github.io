@@ -166,7 +166,7 @@ const LINKS = {
     { name: "SAIT", url: "https://www.sait.ca/", logo: "images/logos/sait.svg" },
     { name: "Grapple", url: "https://grapplersguide.com/amember/login", logo: "images/logos/grapple.png" },
     { name: "LinkedIn", url: "https://www.linkedin.com/", logo: "images/LInkInLogo.png" },
-    { name: "MIT online courses", url: "https://ocw.mit.edu/", logo: "https://alum.mit.edu/sites/default/files/styles/visual_story_group_large/public/images/mitocw_1024x768.jpg" },
+    { name: "MIT online courses", url: "https://ocw.mit.edu/", logo: "images/logos/mit-ocw.png" },
     { name: "AtlasObscura", url: "https://www.atlasobscura.com/", logo: "images/logos/atlas-obscura.png" },
     { name: "regex101", url: "https://regex101.com/", logo: "images/logos/reg-ex101.png" },
     { name: "Auto Reg Renewal Online", url: "https://www.e-registry.ca", logo: "images/logos/alberta-auto-registraion.png" },
