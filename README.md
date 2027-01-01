@@ -9,10 +9,6 @@ This site was formated using [GitHub markdown formatting](https://help.github.co
 
 Every link on the start page is in [links.js](links.js). Add, change or remove a line there, and the menus, logos and search box all follow. The notes at the top of the file show how.
 
-## Testing
-
-With [Node.js](https://nodejs.org/) installed, run `npm install` and `npx playwright install chromium` once, then `npm test`. The tests check the bottom menus and the warning for mistakes in links.js.
-
 ## Notes
 
 [information with tables](https://help.github.com/articles/organizing-information-with-tables/)
