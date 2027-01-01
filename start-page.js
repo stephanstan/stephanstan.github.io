@@ -93,10 +93,21 @@ function buildBottomMenus(menus) {
       const byMouse = usedMouse && event.detail > 0;
       if (byMouse || !menu.classList.contains('open')) open(); else closeAll();
     });
+
+    // Close the menu when the keyboard moves on to something outside it
+    menu.addEventListener('focusout', event => {
+      if (event.relatedTarget && !menu.contains(event.relatedTarget)) closeAll();
+    });
   });
 
   document.addEventListener('click', event => { if (!event.target.closest('.dropup')) closeAll(); });
-  document.addEventListener('keydown', event => { if (event.key === 'Escape') closeAll(); });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    // Go back to the button, because the link in use is about to disappear
+    const menu = document.activeElement.closest('.dropup.open');
+    if (menu) menu.firstElementChild.focus();
+    closeAll();
+  });
 }
 
 function setUpSearch(links) {
@@ -163,8 +174,42 @@ function setUpSearch(links) {
   window.addEventListener('pageshow', update);
 }
 
-if (typeof LINKS === 'undefined') {
-  document.getElementById('problem').hidden = false;
+// Looks for mistakes in links.js that the browser doesn't report itself, such as
+// a misspelled "url". Returns what is wrong, or nothing if the list is fine.
+function findMistake(links) {
+  const isText = value => typeof value === 'string' && value !== '';
+
+  const checkLinks = (list, where) => {
+    if (!Array.isArray(list)) return `${where} has no "links" list.`;
+    for (const link of list) {
+      if (!link) return `${where} has an extra comma.`;
+      if (!isText(link.name)) return `${where} has a link with no "name".`;
+      if (!isText(link.url)) return `${where} has no "url" for "${link.name}".`;
+    }
+  };
+
+  for (const part of ['topMenus', 'logos', 'bottomMenus']) {
+    if (!Array.isArray(links[part])) return `The "${part}" list is missing.`;
+  }
+  for (const part of ['topMenus', 'bottomMenus']) {
+    for (const entry of links[part]) {
+      if (!entry) return `The "${part}" list has an extra comma.`;
+      if (!isText(entry.menu)) return `An entry in "${part}" has no "menu" name.`;
+      // A top menu can be a plain link instead of a list
+      if (part === 'topMenus' && !entry.links && isText(entry.url)) continue;
+      const mistake = checkLinks(entry.links, `The "${entry.menu}" menu`);
+      if (mistake) return mistake;
+    }
+  }
+  return checkLinks(links.logos, 'The "logos" list');
+}
+
+const mistake = typeof LINKS === 'undefined' ? null : findMistake(LINKS);
+
+if (typeof LINKS === 'undefined' || mistake) {
+  const problem = document.getElementById('problem');
+  if (mistake) problem.textContent = `The links can't be shown because links.js has a mistake. ${mistake} Fix that, or undo the last change to the file, to bring them back.`;
+  problem.hidden = false;
 } else {
   buildTopMenus(LINKS.topMenus);
   buildLogos(LINKS.logos);
